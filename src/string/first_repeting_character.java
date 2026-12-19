@@ -12,7 +12,7 @@ class first_repeating{
 
             }
             if(count>=2){
-                System.out.println("first repaeting charcater:"+str.charAt(i));
+                System.out.println("first _repaeting charcater:"+str.charAt(i));
                 found=true;
                 break;
             }
